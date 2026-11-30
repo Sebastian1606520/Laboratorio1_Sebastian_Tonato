@@ -8,6 +8,7 @@ import TextAnswer from "./components/TextAnswer";
 import AdminQuestionForm from "./components/AdminQuestionForm";
 import questions from "./data/questions";
 
+// Ajuste de maquetacion y estructura principal de la encuesta
 const App = () => {
   return (
     <>
