@@ -49,3 +49,6 @@ Para este laboratorio se utilizó la asistencia de Gemini como herramienta de co
   - Ajuste en la estructura del componente `Panel` y de `QuestionCard` para recibir correctamente sus elementos internos a través de `children`.
   - Corrección de la asociación entre `label` e `input` asegurando identificadores dinámicos únicos para la pestaña Accessibility de DevTools.
   - Organización final del archivo `README.md` y comandos de despliegue en GitHub respetando las restricciones de entrega.
+
+
+  
