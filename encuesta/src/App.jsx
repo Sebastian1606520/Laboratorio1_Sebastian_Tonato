@@ -48,3 +48,4 @@ const App = () => {
 };
 
 export default App;
+// Ajuste de margen y estructura principal
