@@ -1,3 +1,4 @@
+// Validacion de props para renderizado dinamico con children
 export const formatProgress = (number, total) => `Pregunta ${number} de ${total}`;
 
 const QuestionCard = ({ question, number, total, children }) => (
