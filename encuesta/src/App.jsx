@@ -10,6 +10,10 @@ import questions from "./data/questions";
 
 // Ajuste de maquetacion y estructura principal de la encuesta
 const App = () => {
+
+  const handleClearAnswers = () => {
+    console.log("Borrar mis respuestas");
+  };
   return (
     <>
       <main>
@@ -20,6 +24,10 @@ const App = () => {
         </Panel>
 
         <Panel id="survey" title="Preguntas">
+          <button type="button" onClick={handleClearAnswers}>
+            Borrar mis respuestas
+          </button>
+
           <QuestionCard question={questions[0]} number={1} total={questions.length}>
             <ChoiceOption questionId={questions[0].id} option={questions[0].options[0]} />
             <ChoiceOption questionId={questions[0].id} option={questions[0].options[1]} />
