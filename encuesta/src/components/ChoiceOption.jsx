@@ -1,15 +1,13 @@
-const ChoiceOption = ({ questionId, option }) => {
+const ChoiceOption = ({ questionId, option, onAnswer }) => {
   
   const handleChange = (event) => {
-    console.log(
-      `Pregunta ${questionId}: ${event.target.value}`
-    );
+    onAnswer(questionId, event.target.value);
   };
 
   return(
   <div>
     <input
-      type="radio" id={`q${questionId}-opt-${option.value}`} value={option.value} onChange={handleChange}
+      type="radio" id={`q${questionId}-opt-${option.value}`} name={`question-${questionId}`} value={option.value} onChange={handleChange}
     />
     <label htmlFor={`q${questionId}-opt-${option.value}`}>
       {option.label}
