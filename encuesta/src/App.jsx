@@ -34,11 +34,11 @@ const App = () => {
       <main>
         <Header answeredCount={answeredCount}/>
 
-        <Panel id="register" title="Registro">
+        <Panel title="Registro">
           <RegisterForm />
         </Panel>
 
-        <Panel id="survey" title="Preguntas">
+        <Panel title="Preguntas">
           <button type="button" onClick={handleClearAnswers}>
             Borrar mis respuestas
           </button>
@@ -67,7 +67,7 @@ const App = () => {
           </QuestionCard>
         </Panel>
 
-        <Panel id="admin" title="Administración de preguntas">
+        <Panel title="Administración de preguntas">
           <AdminQuestionForm />
         </Panel>
 
