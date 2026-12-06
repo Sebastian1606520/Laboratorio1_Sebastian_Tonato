@@ -44,19 +44,26 @@ const App = () => {
           </button>
 
           <QuestionCard question={questions[0]} number={1} total={questions.length}>
-            <ChoiceOption questionId={questions[0].id} option={questions[0].options[0]} onAnswer={handleAnswer} />
-            <ChoiceOption questionId={questions[0].id} option={questions[0].options[1]} onAnswer={handleAnswer}/>
-            <ChoiceOption questionId={questions[0].id} option={questions[0].options[2]} onAnswer={handleAnswer}/>
+            <ChoiceOption questionId={questions[0].id} option={questions[0].options[0]} onAnswer={handleAnswer}
+            checked={answers[questions[0].id] === questions[0].options[0].value} />
+            <ChoiceOption questionId={questions[0].id} option={questions[0].options[1]} onAnswer={handleAnswer}
+            checked={answers[questions[0].id] === questions[0].options[1].value} />
+            <ChoiceOption questionId={questions[0].id} option={questions[0].options[2]} onAnswer={handleAnswer}
+            checked={answers[questions[0].id] === questions[0].options[2].value} />
           </QuestionCard>
 
           <QuestionCard question={questions[1]} number={2} total={questions.length}>
-            <ChoiceOption questionId={questions[1].id} option={questions[1].options[0]} onAnswer={handleAnswer} />
-            <ChoiceOption questionId={questions[1].id} option={questions[1].options[1]} onAnswer={handleAnswer} />
-            <ChoiceOption questionId={questions[1].id} option={questions[1].options[2]} onAnswer={handleAnswer} />
+            <ChoiceOption questionId={questions[1].id} option={questions[1].options[0]} onAnswer={handleAnswer}
+            checked={answers[questions[1].id] === questions[1].options[0].value} />
+            <ChoiceOption questionId={questions[1].id} option={questions[1].options[1]} onAnswer={handleAnswer}
+            checked={answers[questions[1].id] === questions[1].options[1].value} />
+            <ChoiceOption questionId={questions[1].id} option={questions[1].options[2]} onAnswer={handleAnswer}
+            checked={answers[questions[1].id] === questions[1].options[2].value} />
           </QuestionCard>
 
           <QuestionCard question={questions[2]} number={3} total={questions.length}>
-            <TextAnswer questionId={questions[2].id} onAnswer={handleAnswer} />
+            <TextAnswer questionId={questions[2].id} onAnswer={handleAnswer} 
+            value={answers[questions[2].id] || ""} />
           </QuestionCard>
         </Panel>
 
